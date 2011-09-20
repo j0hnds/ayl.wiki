@@ -28,3 +28,9 @@ First, implement a Ruby class that provides the following public methods:
       end
 
     end
+
+Then, inform Ayl of your engine implementation:
+
+    Ayl::Engine.add_engine MyEngine.new
+
+Now, Ayl will use your engine to submit messages for asynchronous processing.
