@@ -28,4 +28,4 @@ The method will be invoked asynchronously using the default queuing parameters. 
 
     ClassWithLongRunningMethod.ayl_send_opts(:long_running_method, 'arg1', 'arg')
 
-As noted above, if you have installed only 'ayl', the code above will actually be run synchronously because no asynchronous engine has been specified. See {ayl-beanstak}[https://github.com/j0hnds/ayl-beanstalk] for an example of how asynchronous options might be used.
+As noted above, if you have installed only 'ayl', the code above will actually be run synchronously because no asynchronous engine has been specified. See [ayl-beanstak]([https://github.com/j0hnds/ayl-beanstalk) for an example of how asynchronous options might be used.
