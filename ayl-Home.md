@@ -4,4 +4,7 @@ The actual implementation of the code that executes the methods has been abstrac
 
 If you would like to leverage asynchronous processes in your rails application, take a look at [ayl-rails](https://github.com/j0hnds/ayl-rails); it provides the ability to asynchronize ActiveRecord callbacks (e.g. after_save, after_update, etc.).
 
+See the following links to use ayl.
+
+* [[Using ayl]]
 * [[Implementing your own Engine]]
