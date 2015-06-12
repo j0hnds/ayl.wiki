@@ -1,4 +1,4 @@
-The following is a quick example of using ayl in your code. This example is engine-agnostic. In fact, the default engine will simply execute your code synchronously. Once you have decided on the engine to use, ayl-beanstalk, or some other engine, the only thing that will change is the configuration of your engine. All other application will remain the same.
+The following is a quick example of using ayl in your code. This example is engine-agnostic. In fact, the default engine will simply execute your code synchronously. Once you have decided on the engine to use, ayl-beanstalk, or some other engine, the only thing that will change is the configuration of your engine. All other application code will remain the same.
 
 Let's say you have a static method on a class that takes a long time to run and can be executed asynchronously from the rest of your application. The following is an example of such a class.
 
